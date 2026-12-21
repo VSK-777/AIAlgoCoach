@@ -365,7 +365,7 @@ const AboutDeveloper = () => {
                         <SocialCard icon={FaGithub} title="GitHub" subtitle="@VSK-777" href="https://github.com/VSK-777" delay={0.1} />
                         <SocialCard icon={FaLinkedin} title="LinkedIn" subtitle="Vajjha Sai Krishna" href="https://www.linkedin.com/in/vajjha-sai-krishna" delay={0.2} />
                         <SocialCard icon={MdEmail} title="Email" subtitle="vajjhasaikrishna@gmail.com" href="mailto:vajjhasaikrishna@gmail.com" delay={0.3} />
-                        <SocialCard icon={Globe} title="Portfolio" subtitle="Coming Soon" disabled={true} delay={0.4} />
+                        <SocialCard icon={Globe} title="Portfolio" subtitle="vajjha-sai-krishna.vercel.app" href="https://vajjha-sai-krishna.vercel.app/" delay={0.4} />
                     </div>
                 </section>
 
