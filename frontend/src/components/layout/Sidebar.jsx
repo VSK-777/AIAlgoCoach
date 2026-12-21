@@ -17,7 +17,7 @@ const Sidebar = ({ isOpen, setIsOpen }) => {
         { name: 'Dashboard', icon: LayoutDashboard, path: `/dashboard` },
         { name: 'AI Insights', icon: Brain, path: '/ai-insights' },
         { name: 'Analytics', icon: Activity, path: '/analytics' },
-        { name: 'About AIAlgoCoach', icon: User, path: '/about' },
+        { name: 'About Developer', icon: User, path: '/about' },
     ];
 
     return (
