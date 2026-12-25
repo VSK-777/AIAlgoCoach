@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
+import { ArrowLeft } from 'lucide-react';
 import api from '../api/axiosConfig';
 
 const Register = () => {
@@ -167,6 +168,13 @@ const Register = () => {
             <div className="absolute inset-0 bg-slate-50 overflow-hidden -z-20" />
             
             <div className="w-full max-w-md glass-card border border-white">
+                <Link
+                    to="/"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-primary transition-colors mb-6"
+                >
+                    <ArrowLeft size={16} />
+                    Back to Home
+                </Link>
                 <div className="text-center mb-8">
                     <h1 className="text-3xl font-bold text-slate-800 tracking-tight">Create Account</h1>
                     <p className="text-slate-500 mt-2">Join AIAlgoCoach today</p>
