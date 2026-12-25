@@ -126,11 +126,11 @@ const Home = () => {
                         <a href="#ai-mentor" className="hover:text-primary transition-colors">AI Mentor</a>
                     </nav>
 
-                    <div className="flex items-center gap-3">
+                    <div className="flex items-center gap-2 sm:gap-3 shrink-0">
                         {isAuthenticated ? (
                             <Link
                                 to="/dashboard"
-                                className="btn-primary py-2 px-5 text-sm inline-flex items-center gap-2"
+                                className="btn-primary py-2 px-4 sm:px-5 text-sm inline-flex items-center gap-2 whitespace-nowrap"
                             >
                                 Dashboard
                                 <ArrowRight size={16} />
@@ -139,13 +139,13 @@ const Home = () => {
                             <>
                                 <Link
                                     to="/login"
-                                    className="px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100/80 transition-colors"
+                                    className="px-3 sm:px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-100/80 transition-colors whitespace-nowrap"
                                 >
                                     Sign In
                                 </Link>
                                 <Link
                                     to="/register"
-                                    className="btn-primary py-2 px-5 text-sm inline-flex items-center gap-1.5"
+                                    className="btn-primary py-2 px-3.5 sm:px-5 text-sm inline-flex items-center gap-1.5 whitespace-nowrap"
                                 >
                                     Get Started
                                     <ChevronRight size={16} />
